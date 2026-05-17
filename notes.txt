@@ -337,6 +337,151 @@ strcmp(s1,s2) - compare
 
 
 
+---------------------------------------------------------------------
+
+
+function - user define function 
+
+function -> collection of instructions , that executes line by line and give certain outputs 
+            set of instructions 
+
+
+function -> part 1:     return type  
+            part 2:     function name 
+            part 3:     parameter - argument 
+
+
+len =  strlen(str);
+
+    part 1 -> return type -> int 
+    part 2 -> strlen
+    part 3 -> argument -> char[]
+
+    int strelen(char str[]){
+
+
+    }
+
+
+strcpy -> 
+        part 1 :   char[] 
+        part 2 :   strcpy
+        part 3 :   char[],char[]
+
+strcmp ->
+        part 1: int  
+        part 2: strcmp
+        part 3: char[],char[] 
+
+        royal , royal  =>  00000  => 0  
+        royal , ram    =>  014    => 14 
+        ram   , royal  =>  0-14   => -14 
+
+
+
+1) no return no argument   ==>   void add()
+2) no return with argument ==>   void mul(int a,int b)
+3) return type with with argument  ==> int add(int a,int b) 
+4) return type no argument 
+5)
+
+void -> no return 
+
+
+
+calc ->
+        add 
+        sub 
+        mul
+        div
+
+
+        main -> add sub mul div 
+
+
+
+Calc 
+    1) basic calculator   : add , sub , mul , div  
+    2) scientific calculator : sin , cos ,sqrt , cube , 
+    3) financial calculator  : simpleInterest {p,n,r} , 
+
+
+
+calc.c 
+
+add
+sub
+multi
+div
+sin
+cos
+sqrt
+cube
+simpleInterest
+
+
+-------------------------------------------------------------------
+
+
+no return no argument 
+void add(){
+    int a,b,ans;
+    printf("\nEnter two numbers");
+    scanf("%d%d",&a,&b);
+    ans = a+b; 
+    printf("\nadd = %d",ans);
+}
+
+
+no return with argument 
+void add(int a,int b){
+    int ans;
+    ans = a+b; 
+    printf("\nadd = %d",ans);
+}
+
+-------------------------------------------------------------------
+
+create a function oddEven => that take 1 argument and print argument value is odd or even 
+-------------------------------------------------------------------
+
+
+with return with argument 
+{we will pass input as argument no need to read input inside function }
+int add(int a,int b){
+    int ans;
+    ans = a+b;
+    return ans;
+}
+
+with return but no argument { no argument means we need take input inside function}
+int add(){
+    int a;
+    int b;
+    printf("\nEnter two numbers");
+    scanf("%d%d",&a,&b);
+    int ans;
+    ans = a+b;
+    return ans;
+}
+
+
+
+1) create function factorial that accept num as argument and returns the factorial of a number. 
+        e.g 
+                num => 5 {5*4*3*2*1}
+                ans => 120 
+
+                num => 3 {3*2*1} => 6 
+
+2)  
+
+
+
+
+
+
+
 
 
 
